@@ -5,7 +5,7 @@
 
 Glossip is a proposed personal beauty intelligence platform for regular makeup users. It helps people discover what suits them, create new looks with their existing makeup collection and confidently explore new products. Glossip is a technology solution provider, not a cosmetics manufacturer or retailer.
 
-[About Glossip — group source of truth](index.html) | [App prototype](app.html) | [GitHub Pages settings](https://github.com/third-puto-warwick/glossip/settings/pages)
+[About Glossip — group source of truth](about.html) | [App prototype](app.html) | [GitHub Pages settings](https://github.com/third-puto-warwick/glossip/settings/pages)
 
 > **Status:** Working concept from the Agentic AI Sprint, 9 December 2026. Customer hypotheses, partnerships, integrations and commercial arrangements are not yet validated. The About page is our group source of truth; a separate interactive fictional-data app demo is available. Visual direction follows the supplied mood board, adapted for approachability.
 
@@ -139,7 +139,7 @@ Success measures: first useful recommendation, confirmed existing product utilis
 
 ## 7. Repository
 
-- `index.html`: mobile-first, self-contained visual business model, with circular model, JTBD and all four layers.
+- `about.html`: mobile-first, self-contained visual business model, with circular model, JTBD and all four layers.
 - `README.md`: source summary of agreed concept and assumptions.
 
 To publish the visual documentation, open repository **Settings → Pages → Deploy from a branch → main → / (root)**. The About page is documentation; app.html is a browser-local fictional-data prototype, with no external API calls or live tester fulfilment. Keep secrets and personal data out of this public repository.
@@ -196,3 +196,7 @@ Yvette proposed a brief lip-gloss application animation for page transitions; re
 ## 14. Mood-board typography
 
 Playfair Display and DM Sans approximate the supplied mood board (exact typefaces unknown), with Georgia/system fallbacks. Human imagery is illustrative; remote fonts and photographs require connectivity. The About and app pages share the warm neutral visual direction.
+
+## 15. Warm inclusive refinement and routing
+
+`index.html` is the consumer app homepage; `app.html` mirrors it for legacy access. `about.html` is the consolidated group source of truth. Vercel clean URLs are enabled. Warm ivory, peach, rosewood and cocoa; approachable everyday portraits and no assumed skin type from images. Visual assets remain illustrative and require review for representation and rendering.
