@@ -223,3 +223,50 @@ All six targeted failures from the earlier stress test now pass in the revised s
 
 ### Outfit styling partnership hypothesis
 Another student group's outfit recommendation solution could complement Glossip: optional outfit colour/occasion input → owned-makeup look → optional discovery. The user manually chooses context; no live partner link, profile sharing, referral agreement or external integration. Validate user value, attribution, consent and commercial terms before connecting. This is separate from the existing relationship guidance partnership hypothesis.
+
+
+## 18. Agentic AI — visual beauty intelligence (9 December 2026)
+
+**Workshop insight:** The value of an agent is to access knowledge, process it and deliver it in the form most useful to the person, replacing manual steps rather than simply adding a chatbot. A relationship companion may benefit from guided voice conversation; beauty decisions require visual understanding and visual outputs.
+
+**Glossip: SEE → THINK → SHOW → LEARN.** Preserve the Responsible Beauty Intelligence category and owned-product-first North Star. Visual Beauty Intelligence Agent describes the proposed experience, not a separate product.
+
+```mermaid
+flowchart TD
+    A["SEE: outfit and inspiration images, user intent"] --> B["Retrieve authorised preferences, My Shelf, product evidence"]
+    B --> C["THINK: interpret colours, plan combinations and rank owned products"]
+    C --> D["Ethical validation: harm, information integrity, privacy, fairness"]
+    D --> E["SHOW: illustrative looks and application guidance"]
+    E --> F["User confirms, refines or rejects"]
+    F --> G["LEARN: update only confirmed preferences and feedback"]
+    G --> B
+    D --> H["Withhold or redirect if validation fails"]
+```
+
+| Manual work | Proposed agent capability |
+|---|---|
+| Search inspiration and tutorials | Retrieve permitted visual references and contextual techniques |
+| Remember makeup collection | Retrieve structured owned inventory |
+| Match an outfit to makeup | Interpret outfit images or user-confirmed colours and preferences |
+| Compare options | Assess evidence, budget, relevance and collection gaps |
+| Imagine the result | Illustrate suitable combinations and application steps |
+| Check ingredient concerns | Apply independent evidence-based validation; never guarantee safety |
+
+Multimodality enables image understanding and illustration. Agentic behaviour requires goal-directed orchestration of retrieval, reasoning, tool use, validation, feedback and exception handling; image generation alone is not agentic AI.
+
+### Execution priority
+
+| Priority | Scope | Dependency / acceptance |
+|---|---|---|
+| P0 | WP02 secure data and WP05 backend ethical enforcement | Authorised retrieval, private persistence, fail-closed validation |
+| P0 | WP06/07 grounded shelf-based combinations and outfit/inspiration interpretation | Valid product IDs; optional image processing only with verified permissions and data handling; manual colour input fallback |
+| P1 | WP06 illustrative look output and refinement | Visuals grounded in selected products; label simulations and preserve natural complexions; no fabricated shade accuracy |
+| P2 | Personal-photo virtual try-on | Separate verified privacy, security, consent, accuracy and ethical review |
+
+Validate product choices before illustration and check final content for unsupported claims and prohibited promotion. Use licensed references or clearly labelled synthetic visuals; preserve natural skin tone and texture. No automatic ethnicity inference, attractiveness scoring, whitening, purchases or data sharing. Personal facial-image processing remains disabled until appropriate safeguards are verified. Offer a text/manual fallback when image services are unavailable.
+
+### Current status and related decisions
+
+This is a proposed capability and development direction, not evidence of live vision, image generation, autonomous agents or working AR. Existing prototype intelligence remains rule-based and frontend-local. The About page now has committed visual journeys, overconsumption and decision uncertainty, proposed UK beachhead and illustrative TAM/SAM/SOM, and the affiliate-first business model (commit 56b603c437478ca05b12a6b6dc7d193d0fa2bb2f). Market assumptions, external market benchmark and commercial terms require verification before external reliance. Production deployment of that commit was blocked by Vercel's daily API deployment limit; this documentation update does not assert a production release.
+
+Next validation: compare text-only versus illustrated shelf-based looks with target users; measure useful-look completion, understanding of product selection, confirmed reuse, refinement effort and trust in the visual output. Do not optimise for purchase volume.
