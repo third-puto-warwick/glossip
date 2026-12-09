@@ -1,0 +1,12 @@
+{
+  "name": "glossip-preview",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test": "node safeguards.test.js && node server/policy.test.cjs && node server/api.test.cjs",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  }
+}
