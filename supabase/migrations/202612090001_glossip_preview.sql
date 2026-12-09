@@ -43,7 +43,10 @@ create policy products_demo_read on public.glossip_products for select to authen
 grant select,insert,update,delete on public.glossip_profiles,public.glossip_shelf,public.glossip_consent to authenticated;
 grant select,delete on public.glossip_saved_looks to authenticated;
 grant all on public.glossip_products,public.glossip_profiles,public.glossip_shelf,public.glossip_saved_looks,public.glossip_consent to service_role;
-create policy own_profile on public.glossip_profiles for all to authenticated using ((select auth.uid())=user_id) with check ((select auth.uid())=user_id);
+create policy own_profile_read on public.glossip_profiles for select to authenticated using ((select auth.uid())=user_id);
+create policy own_profile_delete on public.glossip_profiles for delete to authenticated using ((select auth.uid())=user_id);
+create policy own_profile_insert on public.glossip_profiles for insert to authenticated with check ((select auth.uid())=user_id and exists(select 1 from public.glossip_consent c where c.user_id=(select auth.uid()) and c.purpose='optional_preferences' and c.granted));
+create policy own_profile_update on public.glossip_profiles for update to authenticated using ((select auth.uid())=user_id) with check ((select auth.uid())=user_id and exists(select 1 from public.glossip_consent c where c.user_id=(select auth.uid()) and c.purpose='optional_preferences' and c.granted));
 create policy own_shelf on public.glossip_shelf for all to authenticated using ((select auth.uid())=user_id) with check ((select auth.uid())=user_id);
 create policy own_consent on public.glossip_consent for all to authenticated using ((select auth.uid())=user_id) with check ((select auth.uid())=user_id);
 create policy own_look_read on public.glossip_saved_looks for select to authenticated using ((select auth.uid())=user_id);
@@ -54,4 +57,13 @@ insert into public.glossip_products(id,name,category,shade,purpose,classificatio
 ('gold','Soft bronze shadow','Eyes','#a78055','temporary colour','ordinary_makeup','fictional','demo-1',array['synthetic-base-gold','synthetic-pigment-gold'],true,'Glossip synthetic fixture',8,true,400,false),
 ('berry','Sheer berry tint','Lip','#8e4768','temporary colour','ordinary_makeup','fictional','demo-1',array['synthetic-base-berry','synthetic-pigment-berry'],true,'Glossip synthetic fixture',7,true,500,false),
 ('peach','Peach powder blush','Blush','#e49b7d','temporary colour','ordinary_makeup','fictional','demo-1',array['synthetic-base-peach','synthetic-pigment-peach'],true,'Glossip synthetic fixture',6,true,300,false);
+-- Withdrawal removes stored optional preferences even for a direct authenticated REST request.
+create function public.glossip_erase_preferences() returns trigger language plpgsql security invoker set search_path='' as $
+begin
+ if TG_OP='DELETE' then delete from public.glossip_profiles where user_id=old.user_id; return old; end if;
+ if not new.granted then delete from public.glossip_profiles where user_id=new.user_id; end if;
+ return new;
+end; $;
+revoke all on function public.glossip_erase_preferences() from public,anon;
+create trigger glossip_consent_withdraw after insert or update or delete on public.glossip_consent for each row execute function public.glossip_erase_preferences();
 commit;
