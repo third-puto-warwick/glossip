@@ -50,3 +50,36 @@ In the available JS execution environment, using a CommonJS/assert shim and mock
 - No production release until critical tests pass and owner explicitly approves the tested change. No claims of medical safety, GDPR compliance, or production readiness.
 
 References: https://supabase.com/docs/guides/database/postgres/row-level-security · https://supabase.com/docs/guides/auth/managing-user-data · https://vercel.com/docs/environment-variables · https://vercel.com/docs/functions/runtimes/node-js
+
+
+## Gate 4 follow-on planning — Image-first agentic intelligence (9 December 2026)
+
+Workshop insight: an agent accesses knowledge, processes it and delivers it to users; it should replace meaningful manual work. For Glossip, the primary modality is visual: **Access images → Process → Illustrate**. The relationship venture's voice interface is an analogy, not a requirement to duplicate it. The purpose is to remove manual product identification, colour coordination, tutorial searching and mental visualisation; users retain control over product confirmation and decisions.
+
+### Proposed agent workflow (not implemented)
+1. Interpret the user's goal and obtain authorised context: owned shelf, confirmed preferences, outfit colours and occasion. Optional guided text remains available.
+2. Retrieve approved product images, variant-specific swatches and attributed beauty knowledge. Future outfit or makeup collection photos require a secure, separately permissioned path; no personal uploads in this preview.
+3. Extract visible colours, product label candidates and finish where supported. Ask for confirmation of uncertain product matches; never infer identity, ethnicity, skin conditions, ingredients or undertone from pixels alone.
+4. Use the authoritative ethical pipeline to select eligible owned products first; withhold unsupported claims, uncertain prohibited products and unvalidated sensitive processing. The image model cannot approve its own output or trigger a purchase.
+5. Assemble a visual look card: reference product images, labelled approximate swatches, an illustrative makeup look on a synthetic or approved model, annotated application steps, actual shelf IDs and concise reasoning. A generated preview is not an exact result, true AR, clinical evidence or verified shade match. Never modify complexion, facial structure or skin texture to satisfy beauty standards.
+6. Validate every referenced product ID and claim, asset permissions, visual labels and consistency with selected products. If validation or image access fails, show an honest text-and-swatch fallback. Allow refine, replace, save and reject; persist only with appropriate authorisation.
+7. Capture confirmed feedback; learn which combinations worked, not perceived attractiveness. No silent sharing or automatic transactions.
+
+### Revised work-package scope (11-package master prompt)
+| WP | Image-first addition | Acceptance |
+|---|---|---|
+| WP02 Data/auth/privacy | Asset metadata, consent and retention design; separate public catalogue assets from private user imagery | No private images or uploads without verified permission/storage/deletion controls |
+| WP04 Shelf/catalogue | Product reference images, variant/shade association, manual correction, source/licence metadata | Unknown or ambiguous image matches require confirmation; no invented product facts |
+| WP05 Ethical engine | Authoritative image input/output gates, untrusted image/OCR text handling, output provenance and fallback | No image-model policy override, fabricated ID, whitening or unlabelled generated result |
+| WP06 Gloss Me Up | Visual-first look cards, owned swatches and illustrative application steps | Every displayed product linked to a validated shelf ID; user can replace or refine |
+| WP07 Ask Glossip | Plan and orchestrate retrieval, visual processing and output, not text-only chat | Supported request returns relevant visuals; missing assets or unsupported intent handled honestly |
+| WP08 Shop Smarter | Compare verified variant images and swatches only on explicit discovery intent | Owned alternative shown; no fabricated commercial facts or visual accuracy claims |
+| WP11 QA/Gate 4 | Independent first-time mobile test plus image failure, privacy, lighting, skin-tone representation, wrong-match and unsupported-intent checks | Measure time to first useful visual look, correct product confirmation, comprehension, no-purchase completion |
+| Post-MVP | Secure opt-in outfit/collection photo understanding, barcode/label recognition, personal try-on, optional partner handoff | Separate privacy/security review; no release until required tests pass |
+
+### Sequencing
+P0: resolve Gate 4 failures (negated shopping intent, real saved-look records, honest failures), verify backend and RLS. P1: approved catalogue assets and deterministic visual look cards with no personal photo uploads. P2: connect a multimodal agent with authorised retrieval and independent validation; start with synthetic or approved reference imagery. P3: opt-in photo workflows and partner integrations after safeguards and testing. Outfit styling partner can provide user-confirmed colour/occasion context through a manual or opt-in handoff; no automatic transfer of photos. Relationship companion remains a separate optional referral hypothesis.
+
+North Star remains better beauty decisions, not more purchases. Additional proposed measures: time to first useful visual recommendation, confirmed owned-product reuse, correct visual product associations, user understanding of illustrative limitations, successful fallback rates. No validated results claimed.
+
+This is a planning change only. No live AI, photo upload, image generation integration, or production deployment has been enabled.
