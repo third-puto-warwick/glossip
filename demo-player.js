@@ -13,5 +13,5 @@ next.addEventListener("click",()=>{pause();advance();});restart.addEventListener
 function setView(v){mobileView=v;manual.hidden=mobile.matches&&v!=="manual";demo.hidden=mobile.matches&&v!=="demo";showManual.setAttribute("aria-pressed",String(v==="manual"));showDemo.setAttribute("aria-pressed",String(v==="demo"));if(mobile.matches&&v==="manual")pause("Demo paused while you explore the manual phone.");}
 showManual.addEventListener("click",()=>setView("manual"));showDemo.addEventListener("click",()=>{setView("demo");if(ready&&index===0&&!reduced.matches)begin();});mobile.addEventListener("change",()=>setView(mobileView));
 frame.addEventListener("load",()=>{const d=frame.contentDocument;if(!d||!d.querySelector("#view")){pause("Demo app unavailable.");return;}ready=true;const stop=e=>{if(e.isTrusted&&playing)pause("Manual takeover · playback paused.");};d.addEventListener("pointerdown",stop,true);d.addEventListener("keydown",stop,true);d.addEventListener("change",stop,true);status.textContent="Ready · guided playback uses the same app controls.";render();if(!reduced.matches&&(!mobile.matches||mobileView==="demo"))begin();});
-setView("manual");render();
+setView(location.hash==="#demo-panel"?"demo":"manual");reset();
 })();
