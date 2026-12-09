@@ -204,3 +204,22 @@ Playfair Display and DM Sans approximate the supplied mood board (exact typeface
 ## 16. Sprint work packages
 
 [Consolidated speaker prompt for Third](THIRD-PROMPT.md). WP01 shell and transition; WP02 optional profile; WP03 shelf search/add/remove; WP04 rule-based intent and illustrative looks; WP05 optional budget tester recommendations (comparison and live commerce pending); WP06 reference policy (production safety/privacy pending); WP07 integrations and partnership concepts only; WP08 local activity and feedback counts; WP09 About page and QA. Page transition 1.15s with kiss mark; opening 2.9s. No live AI or external orders. Full browser testing pending.
+
+## 17. Unified master prompt — remediation sprint (9 December 2026)
+
+WP numbering follows the new eleven-package master prompt, rather than the original nine-package workshop plan.
+
+| WP | Change | Remaining |
+|---|---|---|
+| WP01 | Mobile-first frame, existing splash and accessible navigation retained | Actual device/browser QA |
+| WP04 | Synthetic formulations and canonical product identifiers | Private editable inventory, verified real catalogue |
+| WP05 | Policy v2: exact normalised synthetic ingredient conflicts, fail-closed incomplete records, wider whitening phrase detection, canonical IDs, tester availability, no photo or real purchase authorisation | Server-side enforcement, reviewed ingredient aliases, reliable evidence, real safety/permission/privacy testing; keyword detection remains incomplete |
+| WP06 | Occasion changes product order/selection; outfit colour and style influence selection, simple application steps | True personalised intelligence, saved look CRUD, verified professional advice |
+| WP07 | Recognise selected outfit colours in rule-based Ask Glossip | Contextual conversation and live AI |
+| WP08 | Unavailable testers excluded, budget/spending gates retained | Product comparison and verified availability |
+| WP11 | 27 policy assertions and 9 simulated app workflow checks executed successfully | Full T01–T16 suite, browser, security, accessibility and legal/clinical review |
+
+All six targeted failures from the earlier stress test now pass in the revised synthetic test fixtures. No real sensitivities or medical data collected. Synthetic ingredient tokens are not real formulations. Policy runs in frontend JavaScript and does not establish backend trust. No claim of production readiness.
+
+### Outfit styling partnership hypothesis
+Another student group's outfit recommendation solution could complement Glossip: optional outfit colour/occasion input → owned-makeup look → optional discovery. The user manually chooses context; no live partner link, profile sharing, referral agreement or external integration. Validate user value, attribution, consent and commercial terms before connecting. This is separate from the existing relationship guidance partnership hypothesis.
