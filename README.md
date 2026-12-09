@@ -5,9 +5,9 @@
 
 Glossip is a proposed personal beauty intelligence platform for regular makeup users. It helps people discover what suits them, create new looks with their existing makeup collection and confidently explore new products. Glossip is a technology solution provider, not a cosmetics manufacturer or retailer.
 
-[Visual business blueprint](index.html) | [GitHub Pages settings](https://github.com/third-puto-warwick/glossip/settings/pages)
+[About Glossip — group source of truth](index.html) | [App prototype](app.html) | [GitHub Pages settings](https://github.com/third-puto-warwick/glossip/settings/pages)
 
-> **Status:** Working concept from the Agentic AI Sprint, 9 December 2026. Customer hypotheses, partnerships, integrations and commercial arrangements are not yet validated. The HTML is a concept document, not the consumer app. Final design awaits the mood board.
+> **Status:** Working concept from the Agentic AI Sprint, 9 December 2026. Customer hypotheses, partnerships, integrations and commercial arrangements are not yet validated. The About page is our group source of truth; a separate interactive fictional-data app demo is available. Final design awaits the mood board.
 
 ## 1. First customer and JTBD
 
@@ -142,7 +142,7 @@ Success measures: first useful recommendation, confirmed existing product utilis
 - `index.html`: mobile-first, self-contained visual business model, with circular model, JTBD and all four layers.
 - `README.md`: source summary of agreed concept and assumptions.
 
-To publish the visual documentation, open repository **Settings → Pages → Deploy from a branch → main → / (root)**. The site is documentation only; no user data collection, external API calls or live tester fulfilment are implemented. Keep secrets and personal data out of this public repository.
+To publish the visual documentation, open repository **Settings → Pages → Deploy from a branch → main → / (root)**. The About page is documentation; app.html is a browser-local fictional-data prototype, with no external API calls or live tester fulfilment. Keep secrets and personal data out of this public repository.
 
 No dependencies or build step required.
 
@@ -171,3 +171,14 @@ Reference safeguards: `safeguards.js` and `safeguards.test.js` demonstrate struc
 - Avoid appearance-based pressure or breakup revenge framing. Confidence and worth do not require spending.
 
 Concept-stage conditional ethics pass only; live integrations and partnerships remain unvalidated.
+
+
+## 10. Founders and Guru's follow-up
+
+Third, Guru, Sukriti and Yvette — Warwick students, 2026/27 cohort.
+
+Guru highlighted incorrect product recommendations (allergens and sensitivity), inaccurate data, encryption and geographically appropriate cultural preferences. Verify ingredient data and provenance, withhold real recommendations when essential safety information is missing, and avoid medical claims. Encryption alone is not a sufficient privacy safeguard or evidence of GDPR compliance. Respect individual cultural preferences without regional stereotypes. Guru raised an approval pathway for requested whitening; the existing no-promotion policy remains firm even on request, and approvals cannot override it.
+
+## 11. Interactive app prototype
+
+`app.html` uses an approximate 402 × 874 CSS-pixel Pro-style frame on desktop and responsive mobile layout. It includes sample shelf management, look ideas, optional tester discovery, budget gates, preferences, demo Wrapped and confidence partnership concept. It calls the reference policy module for ranking and tester confirmation. Products and scores are fictional; no real ingredient validation, live AI, virtual try-on, actual orders or cross-app data sharing. Browser-local demo state can be reset. Final appearance is provisional pending mood board. Browser and automated test execution remain outstanding.
