@@ -145,3 +145,29 @@ Success measures: first useful recommendation, confirmed existing product utilis
 To publish the visual documentation, open repository **Settings → Pages → Deploy from a branch → main → / (root)**. The site is documentation only; no user data collection, external API calls or live tester fulfilment are implemented. Keep secrets and personal data out of this public repository.
 
 No dependencies or build step required.
+
+
+## 8. Gate 2 — Ethics and self-love
+
+**Comfortable with yourself. No purchase required.** Glossip celebrates natural skin tones and self-expression. Never promote skin whitening, even if trending or sponsored. Offer non-purchase options first; only recommend purchase choices when users choose to spend.
+
+| Gate | Safeguards |
+|---|---|
+| Harm | No appearance shaming, attractiveness scores or spending pressure; reuse-first, budget and optional testers; flag ingredient uncertainty |
+| Mislead | Attributed evidence, uncertainty, approximate virtual previews, disclosed commission and sponsorship, no invented statistics |
+| Privacy | Design for UK GDPR; minimise data, appropriate consent and processing conditions, no selfie retention by default, correction/deletion, no identifiable data sales |
+| Bias & exclusion | Diverse skin-tone testing, optional cultural context, non-partner inclusion, independent suitability ranking |
+
+Sponsor eligibility: credible and safe product information, relevance, inclusion, transparent terms, privacy, independent ranking and no whitening promotion. Reject campaigns that conflict with self-love.
+
+Reference safeguards: `safeguards.js` and `safeguards.test.js` demonstrate structured-input rules for whitening exclusion, reuse-first, explicit spending intent, budget, commission-invariant ranking and consent/confirmation gates. Run `node safeguards.test.js`. These are not complete natural-language moderation, clinical checks, authentication or GDPR compliance; production integration and adversarial testing remain required.
+
+## 9. Confidence partnership hypothesis
+
+- Relationship app → Glossip: user-initiated date preparation, self-care and post-breakup style rediscovery.
+- Glossip → relationship app: optional guidance referrals when requested.
+- Shared CONFIDENCE Credits: potential virtual try-on or relationship guidance redemption; validate economics and consent.
+- Start with referral links/codes. No automatic exchange of profiles, relationship history, photos or emotional vulnerabilities.
+- Avoid appearance-based pressure or breakup revenge framing. Confidence and worth do not require spending.
+
+Concept-stage conditional ethics pass only; live integrations and partnerships remain unvalidated.
