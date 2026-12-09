@@ -132,7 +132,7 @@ Success measures: first useful recommendation, confirmed existing product utilis
 | Contributor | Input |
 |---|---|
 | Guest speakers / Syed | Clear commercialisation; solution-provider positioning; start with person data; technical delivery and connect products to people |
-| Guru | Commission messaging and cultural context |
+| Guruprabha | Commission messaging and cultural context |
 | Sukriti | Sponsorship bias and trust |
 | Yvette | Reuse existing skin-tone and skin-type assessments |
 | Team direction | Regular makeup users, effortless discovery, inventory utilisation, tester-first purchase, Wrapped |
@@ -173,11 +173,11 @@ Reference safeguards: `safeguards.js` and `safeguards.test.js` demonstrate struc
 Concept-stage conditional ethics pass only; live integrations and partnerships remain unvalidated.
 
 
-## 10. Founders and Guru's follow-up
+## 10. Founders and Guruprabha's follow-up
 
-Third, Guru, Sukriti and Yvette — Warwick students, 2026/27 cohort.
+Third, Guruprabha, Sukriti and Yvette — Warwick students, 2026/27 cohort.
 
-Guru highlighted incorrect product recommendations (allergens and sensitivity), inaccurate data, encryption and geographically appropriate cultural preferences. Verify ingredient data and provenance, withhold real recommendations when essential safety information is missing, and avoid medical claims. Encryption alone is not a sufficient privacy safeguard or evidence of GDPR compliance. Respect individual cultural preferences without regional stereotypes. Guru raised an approval pathway for requested whitening; the existing no-promotion policy remains firm even on request, and approvals cannot override it.
+Guruprabha highlighted incorrect product recommendations (allergens and sensitivity), inaccurate data, encryption and geographically appropriate cultural preferences. Verify ingredient data and provenance, withhold real recommendations when essential safety information is missing, and avoid medical claims. Encryption alone is not a sufficient privacy safeguard or evidence of GDPR compliance. Respect individual cultural preferences without regional stereotypes. Guruprabha raised an approval pathway for requested whitening; the existing no-promotion policy remains firm even on request, and approvals cannot override it.
 
 ## 11. Interactive app prototype
 
@@ -190,3 +190,5 @@ Mood board supplied 9 December 2026: warm ivory (#FAF5ED), taupe (#A58C78), rose
 ## 13. Human-first onboarding (V0.3)
 
 Four optional onboarding steps: welcome, goal, optional undertone/skin feel, and sample or empty shelf. Skip/back supported; browser-local demo choices persist and can be reset. Human portrait imagery from Pexels ([portrait 1](https://www.pexels.com/photo/close-up-photography-of-a-woman-in-brown-top-8342516/), [portrait 2](https://www.pexels.com/photo/a-woman-smiling-20744304/), [makeup routine](https://www.pexels.com/photo/a-beautiful-woman-with-brown-eyes-looking-at-a-mirror-8214036/)) is illustrative, not evidence of actual product results or endorsement. Images load remotely; production should host approved assets locally and review privacy and image usage. Consistent line icons remain the interface standard. No actual personal or medical data requested. Onboarding and image rendering require browser testing.
+
+Yvette proposed a brief lip-gloss application animation for page transitions; respect reduced-motion preferences. Founder name corrected to Guruprabha.
