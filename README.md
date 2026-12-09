@@ -7,7 +7,7 @@ Glossip is a proposed personal beauty intelligence platform for regular makeup u
 
 [About Glossip — group source of truth](index.html) | [App prototype](app.html) | [GitHub Pages settings](https://github.com/third-puto-warwick/glossip/settings/pages)
 
-> **Status:** Working concept from the Agentic AI Sprint, 9 December 2026. Customer hypotheses, partnerships, integrations and commercial arrangements are not yet validated. The About page is our group source of truth; a separate interactive fictional-data app demo is available. Final design awaits the mood board.
+> **Status:** Working concept from the Agentic AI Sprint, 9 December 2026. Customer hypotheses, partnerships, integrations and commercial arrangements are not yet validated. The About page is our group source of truth; a separate interactive fictional-data app demo is available. Visual direction follows the supplied mood board, adapted for approachability.
 
 ## 1. First customer and JTBD
 
@@ -95,7 +95,7 @@ Combine relevant customer, skin-tone, inventory, product, professional and histo
 - Pro Tips: contextual professional advice.
 - Wrapped: celebrate recorded creativity, utilisation and discovery at year-end.
 
-Mobile-first, clean, visual and icon-led with readable labels. One primary decision at a time, no long compulsory questionnaire, no assumed beauty knowledge, no attractiveness scores or shaming, always allow uncertainty and skip. Final visual identity awaits the mood board.
+Mobile-first, clean, visual and icon-led with readable labels. One primary decision at a time, no long compulsory questionnaire, no assumed beauty knowledge, no attractiveness scores or shaming, always allow uncertainty and skip. Visual identity follows the supplied warm-neutral mood board.
 
 ### 04 — Connections: What does it reach outside itself to fetch or send?
 
@@ -181,4 +181,8 @@ Guru highlighted incorrect product recommendations (allergens and sensitivity), 
 
 ## 11. Interactive app prototype
 
-`app.html` uses an approximate 402 × 874 CSS-pixel Pro-style frame on desktop and responsive mobile layout. It includes sample shelf management, look ideas, optional tester discovery, budget gates, preferences, demo Wrapped and confidence partnership concept. It calls the reference policy module for ranking and tester confirmation. Products and scores are fictional; no real ingredient validation, live AI, virtual try-on, actual orders or cross-app data sharing. Browser-local demo state can be reset. Final appearance is provisional pending mood board. Browser and automated test execution remain outstanding.
+`app.html` uses an up to 402 × 874 CSS-pixel Pro-style frame on desktop, capped at the available viewport height with internal scrolling and responsive mobile layout. It includes sample shelf management, look ideas, optional tester discovery, budget gates, preferences, demo Wrapped and confidence partnership concept. It calls the reference policy module for ranking and tester confirmation. Products and scores are fictional; no real ingredient validation, live AI, virtual try-on, actual orders or cross-app data sharing. Browser-local demo state can be reset. Visual styling follows the mood board; design validation is pending. Browser and automated test execution remain outstanding.
+
+## 12. Brand and interaction direction
+
+Mood board supplied 9 December 2026: warm ivory (#FAF5ED), taupe (#A58C78), rosewood (#86564E), espresso (#382820), champagne (#EAD9BB). Use editorial serif selectively for identity, readable system sans-serif for controls and content, warm neutral surfaces, familiar outline icons with labels, and clear active states. Approachable rather than luxury. Desktop frame fits the viewport; header and navigation stay visible while content scrolls internally. Mobile uses the full dynamic viewport. Controls target at least 44 CSS pixels where practicable, with keyboard focus states and reduced-motion support. Accessibility and browser layout still require testing. No new imagery or external font dependencies added.
