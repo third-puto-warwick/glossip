@@ -91,6 +91,6 @@ document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
  save();draw();
 });
 document.addEventListener("change",e=>{if(e.target.id==="budget"){budget=Math.max(0,Math.min(100,Number(e.target.value)||0));draw()}});
-function startOpening(){const el=document.getElementById("opening");if(!el)return;const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;let closing=false;function close(){if(closing)return;closing=true;if(reduced){el.remove();return;}el.classList.add("leaving");setTimeout(()=>el.remove(),320);}document.getElementById("skip-opening").addEventListener("click",close);setTimeout(close,reduced?600:1400);}
+function startOpening(){const el=document.getElementById("opening");if(!el)return;const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;let closing=false;function close(){if(closing)return;closing=true;if(reduced){el.remove();return;}el.classList.add("leaving");setTimeout(()=>el.remove(),320);}document.getElementById("skip-opening").addEventListener("click",close);setTimeout(close,reduced?600:2900);}
 try{draw();startOpening()}catch(error){console.error(error);view.textContent="Glossip could not start. Refresh to try again.";document.getElementById("opening")?.remove();}
 </script></body></html>
