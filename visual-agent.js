@@ -9,14 +9,14 @@ function run(i,p){
  const catalogue=i.catalogue||[],ids=i.shelf||[],map=new Map(catalogue.map(x=>[x.id,x]));
  if(ids.some(id=>!map.has(id)))return fail("Unknown product ID. Review your demo shelf.");
  if(i.imagePending)return fail("Confirm your outfit colour before continuing. No live image interpretation is connected.");
- if(!prompt&&!i.hasContext&&!refinement)return fail("Choose an outfit or describe your desired makeup look.");
- if(prompt&&!i.hasContext&&!/\b(makeup|look|lipstick|lip|blush|shadow|outfit|dress|dinner|date|glam|natural|beauty|shelf|own|wear|style|mascara|gloss|colour|color|make|shimmer|minutes|blue|green|black|ivory|buy|purchase|shop)\b/i.test(prompt))return fail("Try asking about makeup, your outfit or your shelf.");
+ if(!prompt&&!i.hasContext&&!refinement)return fail("Describe your desired makeup look.");
+ if(prompt&&!i.hasContext&&!/\b(makeup|look|lipstick|lip|blush|shadow|outfit|dress|dinner|date|glam|natural|beauty|shelf|own|wear|style|mascara|gloss|colour|color|make|shimmer|minutes|blue|green|black|ivory|buy|purchase|shop)\b/i.test(prompt))return fail("Try asking about makeup or your shelf.");
  let outfit=["Blue","Green","Warm neutrals","Black","Any"].includes(i.outfit)?i.outfit:"Any";
  let occasion=["Everyday","Date night","Soft glam","Bold"].includes(i.occasion)?i.occasion:"Everyday";
  const match=prompt.match(/\b(blue|emerald|green|black|beige|ivory|cream|brown)\b/i);
  if(match&&outfit==="Any"){const c=match[1].toLowerCase();outfit=c==="blue"?"Blue":c==="black"?"Black":["emerald","green"].includes(c)?"Green":"Warm neutrals";}
  if(/\b(dinner|date night)\b/i.test(prompt)&&occasion==="Everyday")occasion="Date night";
- step("Read your confirmed outfit and occasion");
+ step("Read your makeup request and occasion");
  const tone=tidy(i.profile?.tone)||"Not sure",style=tidy(i.profile?.style)||"Everyday";
  step("Retrieved your selected preferences");
  const owned=[...new Set(ids)].map(id=>map.get(id));step("Retrieved your current shelf");
