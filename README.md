@@ -345,3 +345,23 @@ Both ecosystem opportunities remain exploratory: outfit styling group (user-sele
 
 ### Source-of-truth convention
 README is the living group knowledge base; About is the public-facing venture narrative; THIRD-PROMPT.md preserves the original nine-package speaker exercise; the later eleven-package unified master specification and backend preview plan govern current engineering. Do not silently equate old and new WP numbering. All customer, market-sizing, commercial and partnership assumptions require validation. This entry documents planning and observed tests only; no feature or production release is implied.
+
+
+## 22. Visual agent — guided implementation and Figma handover (9 Dec 2026)
+
+**Release boundary:** isolated development branch, not production. The updated Figma export `Premium iPhone App(1).zip` contains Next.js/React frontend, agent route, deterministic selection tools and three illustrative assets. Source review identified fixed preference retrieval, incomplete inspiration analysis, partly hardcoded illustration/Shop Smarter and incomplete refinement continuity. Full React import, live image analysis and image generation are not part of this commit; the existing static premium FE is retained to avoid unverified framework/CMS migration.
+
+### Value demonstration
+SEE → THINK → SHOW → LEARN: confirmed outfit/occasion and optional local clothing-image preview → actual browser demo profile and current shelf → canonical product IDs, local colour guidance and independent synthetic-policy checks → dynamically coloured procedural face chart, actual selected products and steps → contextual refinements and explicit saved-look records. This is a **guided rule-based demonstration**, not a live AI agent or generated photorealistic result. No personal selfie, live AI calls, real safety claims, purchase, API credentials or image retention. Uploaded clothing images remain session-memory previews; colour confirmation is manual. Existing About, opening animation and policy file retained.
+
+- Gloss Me Up and Ask Glossip share the guided selection path; requests do not automatically route to purchase recommendations.
+- Outfit changes and removal of owned products affect selections; refinements preserve supported constraints and update the chart, selected items and instructions.
+- Shop Smarter uses explicit purchase opt-in and category-level collection gaps, not commission ranking; fictional availability and price only.
+- Saved look records retain product IDs and selected constraints, deduplicate and report storage errors; records are inspectable/deletable under Discover Me.
+- Guided example: blue dress → Cobalt Warmth → more natural / five minutes → Blue Hour. Add the fictional berry tint and peach blush to the shelf to expose more meaningful substitutions.
+- Next: import the latest Figma React UI/assets on an isolated branch, resolve CMS/build dependencies, implement genuine image interpretation and generated illustrations via protected backend, confirm permissions and capability labels, test browser flows and real backend before release.
+
+### Change / AI log
+- AI-assisted source audit and static implementation: `visual-agent.js`, `visual-agent-ui.js`, `visual-agent.test.js`, matching `index.html` and `app.html`.
+- Executed 21 deterministic assertions in a JS harness using the existing policy, including outfit change, owned IDs, refinement continuity, synthetic conflicts, missing evidence, policy unavailable, whitening and explicit category gaps. Parsed UI and inline JS; no browser, mobile, accessibility, real AI, persistence integration or backend tests performed. No claim of comprehensive ethical clearance. Guided upload has no semantic image analysis and the face chart is a single stylised illustration, not diverse generated models.
+- Full requirements remain in the uploaded Visual Agentic AI Demo specification (14 sections); staged implementation only. Gate 4 remains open. No manual Vercel deployment requested or initiated; Git-connected preview behaviour depends on project settings.

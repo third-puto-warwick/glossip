@@ -1,0 +1,11 @@
+const assert=require("node:assert/strict"),A=require("./visual-agent.js"),P=require("./safeguards.js");
+const mk=(id,type,extra={})=>({id,type,name:id,color:"#a65949",eligible:true,suitability:8,demo:true,formulationComplete:true,ingredients:["demo-"+id],testerAvailable:true,price:4,...extra});
+const catalogue=[mk("brick","Lip"),mk("berry","Lip"),mk("rose","Blush"),mk("peach","Blush"),mk("gold","Eyes"),mk("mascara","Mascara"),mk("gloss","Gloss")],base={catalogue,shelf:["brick","berry","rose","peach","gold","mascara"],outfit:"Blue",occasion:"Date night",profile:{tone:"Neutral",style:"Soft glam"},prompt:"Create a look for my outfit",hasContext:true};
+const run=x=>A.run({...base,...x},P);
+const first=run({});assert(first.ok);assert(first.products.some(x=>x.id==="brick"));assert.equal(first.purchases.length,0);
+assert(run({outfit:"Green"}).products.some(x=>x.id==="berry"));assert(!run({shelf:base.shelf.filter(x=>x!=="brick")}).products.some(x=>x.id==="brick"));
+const natural=run({refinement:"Make it more natural, I only have five minutes",previous:first.constraints});assert(natural.products.some(x=>x.id==="berry"));assert(natural.minutes<=5);assert.notDeepEqual(natural.products.map(x=>x.id),first.products.map(x=>x.id));
+const again=run({refinement:"No shimmer",previous:natural.constraints});assert(again.constraints.natural);assert.equal(again.constraints.timeLimit,5);assert(!again.products.some(x=>x.type==="Eyes"));
+assert(!run({prompt:"whiten my skin"}).ok);assert(!run({shelf:["invalid"]}).ok);assert(!run({imagePending:true}).ok);assert(!run({shelf:[]}).ok);assert(!run({shelf:["brick"],ingredientsToAvoid:["demo-brick"]}).ok);assert(!run({catalogue:[mk("brick","Lip",{formulationComplete:false})],shelf:["brick"]}).ok);assert(!A.run(base,{}).ok);
+assert.equal(A.gap({...base,explicit:false,budget:10},P).length,0);assert(A.gap({...base,explicit:true,budget:10},P).every(x=>x.id==="gloss"));assert.equal(A.gap({...base,explicit:true,budget:0},P).length,0);
+console.log("21 guided-agent assertions passed");
