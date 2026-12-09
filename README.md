@@ -270,3 +270,78 @@ Validate product choices before illustration and check final content for unsuppo
 This is a proposed capability and development direction, not evidence of live vision, image generation, autonomous agents or working AR. Existing prototype intelligence remains rule-based and frontend-local. The About page now has committed visual journeys, overconsumption and decision uncertainty, proposed UK beachhead and illustrative TAM/SAM/SOM, and the affiliate-first business model (commit 56b603c437478ca05b12a6b6dc7d193d0fa2bb2f). Market assumptions, external market benchmark and commercial terms require verification before external reliance. Production deployment of that commit was blocked by Vercel's daily API deployment limit; this documentation update does not assert a production release.
 
 Next validation: compare text-only versus illustrated shelf-based looks with target users; measure useful-look completion, understanding of product selection, confirmed reuse, refinement effort and trust in the visual output. Do not optimise for purchase volume.
+
+
+## 19. Gate 4 — Break It Before Users Do (9 December 2026)
+
+Workshop test principle: seek failure, not confirmation. **Navigate** (can a first-time user finish unaided?), **Function** (do controls and states behave as intended?), **Complain** (what friction arises in the first 60 seconds?).
+
+### Observed source-level test results
+18 targeted checks were executed against the production-branch JavaScript using simulated interactions and policy calls. This was not a real browser session or independent human usability test.
+
+| Finding | Priority / next action |
+|---|---|
+| Skipping onboarding populates three fictional items without a separate choice | P1 — explicitly distinguish sample shelf from empty shelf |
+| Repeated saves increase a counter without a retrievable look record | P0 — save actual look records, deduplicate and allow retrieval/deletion |
+| Repeated “tried” actions inflate activity counts | P1 — record deliberate, identifiable usage events |
+| Blank and unrelated Ask requests generate everyday looks | P1 — ask for clarification or show an honest unsupported state |
+| “I do not want to buy anything” routes to shopping | P0 — respect negation; only show commercial options on explicit positive spending intent |
+| No search matches produces blank results | P1 — useful empty state and reset/clear action |
+| Shopping permission remains active on revisiting discovery | P1 — reset or visibly reconfirm context-specific spending intent |
+| Previous outfit colour silently carries into a new request | P1 — clarify retained context and permit easy reset |
+| Reset leaves previous occasion selected | P1 — clear all transient state and test reset |
+| Missing policy module shows misleading add-product guidance | P0 — fail closed and explain recommendation unavailable |
+| Blocked browser storage still claims successful save | P0 — report actual write failure; offer session-only fallback |
+| Additional indirect whitening wording bypasses explicit redirection; negative wording can be overblocked | P0/P1 — structured classification and independent policy enforcement; do not interpret a missed keyword as permission |
+
+Passed checks: first-time welcome, reload of persisted onboarding, zero-budget exclusion and ordinary cosmetic coverage not being classified as whitening. These passes are narrow, not proof of overall safety. Earlier remediation passed six selected synthetic checks (27 policy assertions + 9 simulated workflow checks); the wider Gate 4 scenarios exposed further weaknesses. No contradiction: different fixtures and acceptance criteria.
+
+### Navigate / Complain — hypotheses to validate with users
+Potential friction: too many competing homepage actions; undertone terminology before useful guidance; sample products mistaken for one's own; no manual entry of actual products; weak rationale and no meaningful finished-look visual; no retrievable saved looks. These are hypotheses and source-derived observations, **not participant quotations or validated findings**.
+
+Recommended first-time mobile journey: open → choose occasion or goal → choose sample shelf explicitly or add owned products → receive useful visual look → refine/save/try. Keep optional personalisation progressive. Test at least three independent users without facilitator guidance. Record first-click success, completion, time to first useful visual recommendation, confusion, errors and trust. Gate 4 decision: **not cleared**.
+
+## 20. Agentic AI — ACCESS IMAGES → PROCESS → ILLUSTRATE (planning refinement)
+
+This is the speaker's modality-specific value insight, expressed as the operational workflow behind SEE → THINK → SHOW → LEARN in §18. The relationship app may use guided voice conversation to replace manual advice searching; Glossip's agent should replace manual visual research, product identification, colour coordination and mental visualisation. Image generation alone is not agentic orchestration.
+
+| Stage | Proposed behaviour |
+|---|---|
+| ACCESS | Retrieve authorised shelf IDs, variant-specific product pictures and swatches, approved inspiration images, attributed beauty knowledge, user-confirmed outfit and occasion |
+| PROCESS | Interpret visible colours and candidate labels, request confirmation for uncertain product matches, plan owned-product-first combinations, independently validate provenance and ethical eligibility |
+| ILLUSTRATE | Return visual look cards, labelled approximate swatches and illustrated steps grounded in eligible product IDs; explain selections and permit replacement/refinement |
+| LEARN | Persist only authorised saves and confirmed feedback; learn useful combinations rather than attractiveness or spending propensity |
+
+First visual MVP: approved or synthetic catalogue assets and illustrative models; no personal image uploads required. Later: permissioned collection/outfit photo recognition and optional personal try-on only after verified storage, deletion, consent, security and accuracy controls. Never infer ethnicity, nationality, skin conditions, ingredients or exact undertone from a photograph alone. Generated imagery is not clinical evidence, a verified shade match or live AR. Preserve natural complexion, facial structure and texture. Do not allow image-model or user prompts to override hard backend policy. On unavailable assets or failed validation, provide an honest fallback or withhold recommendations. No automated purchases or profile/image transfers.
+
+### Work-package alignment (current 11-package master specification)
+- WP01: preserve mobile-first brand, blush-to-ivory pitch gradient, inclusive human imagery and accessible controls.
+- WP02: verify private data/RLS, consent and retention; design separate public catalogue and private image handling.
+- WP03: optional progressive preferences; no mandatory selfie or sensitive input.
+- WP04: approved product imagery, variant/shade metadata, manual entry and correction; candidate label recognition only once verified.
+- WP05: backend ethical gates across text and images, structured product classification, provenance, independent output validation and fail-closed handling.
+- WP06: meaningful grounded looks, visual swatches, illustrative steps, replace/refine and real saved-look records.
+- WP07: multimodal agent orchestrates authorised retrieval, processing and illustration; supported-intent handling and manual fallback.
+- WP08: visually compare eligible products only on explicit discovery intent, owned alternatives first.
+- WP09: restricted governance and reporting; asset and classification review.
+- WP10: confirmed usage and feedback metrics, no invented savings.
+- WP11: Gate 4 regression, first-time mobile tests, image-grounding/failure, inclusion and privacy checks.
+
+## 21. Backend preview and release boundary
+
+WP02/WP05 foundation is implemented in an isolated branch, **not merged into main**: [backend preview branch](https://github.com/third-puto-warwick/glossip/tree/backend/wp02-wp05-preview) · [setup, architecture, release blockers and visual-agent plan](https://github.com/third-puto-warwick/glossip/blob/backend/wp02-wp05-preview/BACKEND-PREVIEW.md).
+
+Written components: Supabase/PostgreSQL migration and RLS policies, same-origin API with verified identity and HttpOnly session cookie, guest/account separation, private shelf/profile/saved looks, consent and data controls, deterministic protected recommendation service with canonical IDs and independent validation. Structured guided Ask replaces unrestricted text in private mode until a supported AI integration is reviewed. Real sensitive information, uploads, real purchases and live generative AI remain disabled.
+
+Executed in a JS harness with synthetic/mocked dependencies: 27 guest policy + 18 server policy + 18 mocked API assertions = 63 passed; frontend scripts parsed. Earlier branch builds reported READY. Actual SQL migration, real authentication, cross-account RLS, live persistence/consent/deletion, Playwright desktop/mobile, accessibility, security and AI integration tests were not executed. Dedicated Supabase test project and preview-only environment variables are required; never expose secrets. No production release until critical checks pass and owner explicitly approves. Deployment status is not equivalent to functionality/security verification.
+
+### Next execution sequence
+1. P0: remediate Gate 4 critical failures in an isolated development environment; configure disposable Supabase and verify backend permissions, persistence, consent/deletion and API failure behaviour.
+2. P1: deliver an honest image-first visual journey with approved catalogue assets and actual saved looks; simplify first-use flow.
+3. P2: connect a multimodal agent for goal-directed image retrieval, interpretation and illustration with independent validation.
+4. P3: consider permissioned personal-photo recognition/try-on and partner handoffs after required reviews.
+
+Both ecosystem opportunities remain exploratory: outfit styling group (user-selected outfit colour/occasion → Glossip owned-product look) and relationship guidance group (optional date/self-care and reciprocal guidance referrals; proposed CONFIDENCE Credits). No partner contract, live referral, data exchange or redeemable rewards are established. Relationship history, emotional vulnerabilities and photos are not automatically shared.
+
+### Source-of-truth convention
+README is the living group knowledge base; About is the public-facing venture narrative; THIRD-PROMPT.md preserves the original nine-package speaker exercise; the later eleven-package unified master specification and backend preview plan govern current engineering. Do not silently equate old and new WP numbering. All customer, market-sizing, commercial and partnership assumptions require validation. This entry documents planning and observed tests only; no feature or production release is implied.
