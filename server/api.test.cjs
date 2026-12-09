@@ -24,6 +24,6 @@ async function run(){
  assert.equal((await request({action:"delete-account",confirm:"no"})).status,400);
  const deletion=await request({action:"delete-account",confirm:"DELETE",user_id:victim});assert.equal(deletion.status,200);assert.ok(calls.some(x=>x.method==="DELETE"&&x.url.endsWith("/admin/users/"+uid)));assert.ok(!calls.some(x=>x.url.includes(victim)));
  offline=true;assert.equal((await request({action:"recommend",context:{surface:"looks",occasion:"Everyday",outfit:"Any"}})).status,503);
- console.log("16 mocked API assertions passed");
+ console.log("18 mocked API assertions passed");
  }finally{global.fetch=original}
 }run().catch(e=>{console.error(e);process.exitCode=1});
