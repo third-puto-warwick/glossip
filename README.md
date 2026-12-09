@@ -1,0 +1,147 @@
+# 💋 Glossip.
+*Wear your Gloss and Gossip!*
+
+**Person-first · Culture-aware · Brand-neutral**
+
+Glossip is a proposed personal beauty intelligence platform for regular makeup users. It helps people discover what suits them, create new looks with their existing makeup collection and confidently explore new products. Glossip is a technology solution provider, not a cosmetics manufacturer or retailer.
+
+[Visual business blueprint](index.html) | [GitHub Pages settings](https://github.com/third-puto-warwick/glossip/settings/pages)
+
+> **Status:** Working concept from the Agentic AI Sprint, 9 December 2026. Customer hypotheses, partnerships, integrations and commercial arrangements are not yet validated. The HTML is a concept document, not the consumer app. Final design awaits the mood board.
+
+## 1. First customer and JTBD
+
+**The everyday beauty explorer:** regular makeup users who already own products, know their basic routine, want to experiment and may be uncertain what suits them, what to combine or what to buy next.
+
+> When I wear makeup or consider buying something new, help me discover what suits me and make the most of what I own, so I can confidently express myself.
+
+| Job | Value |
+|---|---|
+| Functional | Understand which looks and products suit individual preferences |
+| Utilisation | Mix and match existing products; rediscover underused makeup |
+| Financial | Avoid redundant purchases; try smaller samples first |
+| Emotional | Feel understood without fear of judgement |
+| Social | Express personal and cultural identity |
+
+**North Star:** Better beauty decisions, not more beauty purchases.
+
+Original workshop backbone: personalisation, product comparison, virtual try-on and mix-and-match utilisation.
+
+## 2. Business Model Canvas
+
+| Building block | Glossip |
+|---|---|
+| Customer segments | Regular makeup users first; brands and retailers as commercial customers; professionals and creators as partners |
+| Value propositions | Personalised looks, inventory utilisation, comparison, confident tester-first discovery |
+| Channels | Mobile-first platform, social media, creators, professionals and brand partners |
+| Customer relationships | Low-effort personal companion, progressive discovery, optional feedback and annual Wrapped |
+| Revenue streams | Primary: affiliate commission; later: funded tester campaigns, aggregated market insights and disclosed sponsorship |
+| Key resources | Customer, skin-tone, product, recommendation and inventory data; professional knowledge; secure infrastructure |
+| Key activities | Integrate data, personalise, compare, connect products to consumers, manage partners and learn from outcomes |
+| Key partners | Beauty brands, retailers, makeup artists, influencers, AI providers, assessment providers and fulfilment partners |
+| Cost structure | AI usage, infrastructure, catalogue access, expert fees, creator acquisition, security and operations |
+
+### Circular model
+
+Understand the individual → Recommend looks and products → Experience through reuse or testers → Capture confirmed feedback → Create partner value and earn eligible commission → Improve the experience.
+
+### Who pays whom?
+
+- **Retailers and brands → Glossip:** commission on eligible referred purchases. Potentially pay for relevant tester campaigns or privacy-protected aggregate market intelligence.
+- **Glossip → Professionals and creators:** pay for verified expertise, licensed content or distribution when appropriate; optional future consultation revenue-sharing.
+- **Glossip → Technology providers:** API, catalogue, hosting and other service costs.
+- **Users → Retailers:** buy directly from partner businesses if they choose. Proposed free core Glossip experience; optional samples.
+
+Glossip does not manufacture products, directly sell cosmetics or fulfil samples itself. Partner availability, logistics, commission rates and consent requirements need validation.
+
+Commercial test: total eligible purchase value × commission rate (or eligible traffic × conversion × average eligible purchase value × commission rate) plus other revenue must exceed operating costs. No rates or forecasts are claimed.
+
+## 3. Every app is four layers
+
+### 01 — Data: What does it remember after the user closes the tab?
+
+| Data | Contents |
+|---|---|
+| Customer | Preferences, routines, budget, optional self-described cultural context |
+| Skin tone | Tone, undertone, skin type and colour compatibility; unknown values allowed |
+| Product | Brand, shade, finish, ingredients, price, availability |
+| Makeup inventory | Confirmed owned products and usage |
+| Recommendation | Past suggestions, rationale, saves, accept/reject decisions and tester outcomes |
+| Makeup artist | Attributed professional techniques, credentials, sources, affiliations |
+
+Collect progressively. Distinguish confirmed facts, expert knowledge and AI inferences. Never assume cultural preferences from ethnicity or nationality.
+
+### 02 — Logic: What rules act on data and what do they decide?
+
+Combine relevant customer, skin-tone, inventory, product, professional and historical recommendation information. Interpret natural requests, retrieve relevant evidence, compare, assess suitability, explain options and learn from confirmed feedback.
+
+- Recommend suitable owned products first.
+- Identify genuine collection gaps and complementary products.
+- Recommend small testers when useful.
+- If skin information is unknown, offer optional external assessments or skip.
+- Include non-partner products; commission never influences suitability ranking.
+- Communicate uncertainty and alternatives; no purchases or orders without confirmation.
+- Capture simple feedback without judgement.
+
+**Protection:** collect minimum necessary data; obtain appropriate permissions; secure storage, encryption, authentication, access controls and server-side API keys; do not retain facial images by default; allow correction and deletion. No identifiable profile sales or model training without explicit opt-in. Only appropriately aggregated, privacy-protected brand insights; evaluate re-identification risks.
+
+### 03 — Interface: What does the user see and what can they do?
+
+- My Shelf: snap, scan, search and confirm products.
+- Gloss Me Up: recommend looks from owned products.
+- Discover Me: optional visual discovery and linked assessments.
+- Ask Glossip: natural language, optional photos and voice.
+- Compare / Try Something New: cross-brand comparisons and tester suggestions.
+- Pro Tips: contextual professional advice.
+- Wrapped: celebrate recorded creativity, utilisation and discovery at year-end.
+
+Mobile-first, clean, visual and icon-led with readable labels. One primary decision at a time, no long compulsory questionnaire, no assumed beauty knowledge, no attractiveness scores or shaming, always allow uncertainty and skip. Final visual identity awaits the mood board.
+
+### 04 — Connections: What does it reach outside itself to fetch or send?
+
+| Connection | Fetch / send |
+|---|---|
+| OpenAI API | Retrieve reasoning and intent interpretation; send only minimum relevant context, not personal ChatGPT account access |
+| Existing assessments | Link out to suitable skin-type and undertone tests; users optionally confirm results |
+| Product catalogues/barcodes | Retrieve cross-brand product details via search or barcode queries |
+| Professionals | Obtain attributed guidance and consented consultation requests |
+| Retailers and brands | Fetch prices, availability and samples; send referral links and confirmed tester requests |
+| Virtual try-on | Optional consented image processing and previews |
+| Secure backend | Authorised profile, inventory and feedback updates |
+
+All are proposed connections, not live integrations.
+
+## 4. Differentiation and trust
+
+Glossip leverages general-purpose AI rather than building a foundation model. The proposed value is the structured beauty shelf, person-first data, specialised decision logic, professional knowledge, effortless user experience and real product trials.
+
+Sukriti's concern: sponsorship may make recommendations feel biased. Rank independently of commission, include non-partners, clearly disclose commercial relationships and recommend reuse before purchase. Do not sell identifiable consumer data.
+
+## 5. Validate before coding
+
+| Priority | Scope |
+|---|---|
+| First | Interview regular makeup users; validate decision friction, shelf input effort and trust |
+| Initial MVP hypothesis | Optional profile, inventory, mix-and-match, next purchase/tester recommendation, explanations |
+| Later | Linked assessments, professional integration, virtual try-on, fulfilment, aggregate intelligence, Wrapped |
+
+Success measures: first useful recommendation, confirmed existing product utilisation, recommendation satisfaction, repeat use, tester-to-purchase conversion, commission per active user and operating costs. Report avoided purchases and savings only where supported by actual user confirmation.
+
+## 6. Workshop contributions
+
+| Contributor | Input |
+|---|---|
+| Guest speakers / Syed | Clear commercialisation; solution-provider positioning; start with person data; technical delivery and connect products to people |
+| Guru | Commission messaging and cultural context |
+| Sukriti | Sponsorship bias and trust |
+| Yvette | Reuse existing skin-tone and skin-type assessments |
+| Team direction | Regular makeup users, effortless discovery, inventory utilisation, tester-first purchase, Wrapped |
+
+## 7. Repository
+
+- `index.html`: mobile-first, self-contained visual business model, with circular model, JTBD and all four layers.
+- `README.md`: source summary of agreed concept and assumptions.
+
+To publish the visual documentation, open repository **Settings → Pages → Deploy from a branch → main → / (root)**. The site is documentation only; no user data collection, external API calls or live tester fulfilment are implemented. Keep secrets and personal data out of this public repository.
+
+No dependencies or build step required.
