@@ -376,3 +376,24 @@ Journey: welcome / goal → Discover Me preferences → add actual sample shelf 
 Mock inputs remain editable through existing controls: profile preferences, shelf add/remove, sample/optional local outfit preview and confirmed colour, occasion, request, refinement, saved look deletion, purchase opt-in and budget. Fixed fictional catalogue records are not a product-admin editor. No real purchase, live AI, image semantic interpretation, personal selfie processing or permanent photo retention.
 
 Change/AI log: `index.html` dual-phone presentation shell; `app.html` shared app and storage namespace; `visual-agent-ui.js` isolated saved-look storage; `demo-journey.js` actual UI action sequence; `demo-player.js` playback and journey map. JS syntax and 10-step selector-driver harness executed; real browser, mobile layout and end-to-end click/persistence verification remain pending. Existing About and policy preserved. No production merge or manual deployment.
+
+
+## 24. Agentic AI Sprint — reflection and applied learning (9 Dec 2026)
+
+Source: team member's contemporaneous sprint notes, covering *The Room Has Changed*, vibe coding, the four product gates, and *The Agent's Code*. The open question “Entrepreneurship shifted investment from developing technology to ???” remains unresolved in the notes. Our interpretation (not an attributed speaker answer): as technology becomes accessible, scarce value may shift toward identifying worthwhile problems, contextual human judgement, validation and execution; access, data, expertise and resources are not necessarily equal.
+
+### Product gates
+1. Data, Logic, Interface, Connections: what persists, what decides, what the user can actually do, what authorised services exchange. Challenge: why not use ChatGPT directly? Glossip's proposed differentiation is the integrated visual workflow and structured owned shelf, not exclusive access to a model.
+2. Ethics: harm (emotional and financial purchase pressure; reuse first), mislead (uncertain data/imagery), privacy (GDPR-by-design intent, not certified compliance), bias/exclusion (commission-independent ranking and transparent sponsor eligibility).
+3. Prompt to product: describe problem and constraints → detailed product brief → work packages → iterative build. Base44 was explored; later Figma and GitHub iterations followed.
+4. Break it: Navigate, Function, Complain. Find failure rather than prove success. Independent user and browser checks are still required.
+
+### Agent gates
+- One purpose, one trigger, one clear output: a user requests a look; agent retrieves authorised preferences and shelf plus approved knowledge, selects eligible owned products and returns visual plan, product IDs and application steps.
+- Guardrails: classroom public-source/human approval-per-row example is not identical to Glossip's private-data use case. Preserve user authority and explicit consent; no automatic orders, unverified safety claims or whitening promotion.
+- Design steps: sketch workflow, specify tool instructions and connect services. Zapier was the workshop exercise platform; Glossip's current implementation is a guided app workflow. API access is authorised and scoped; server credentials never belong in client code.
+- Test and improve: break tests for unknown/removed products, insufficient evidence, refinement continuity and purchase permissions. Human contextual judgement remains central; only bounded, scalable workflows should be automated.
+
+Modality-specific learning: ACCESS IMAGES → PROCESS → ILLUSTRATE, rather than another text-only chat interface. SEE → THINK → SHOW → LEARN expresses the Glossip journey. Current implementation has manual image-context confirmation, deterministic selection, procedural illustration and explicit saved-look records. Live image analysis, generated illustration and verified external sources are planned. No claim of a live AI agent or comprehensive ethical clearance.
+
+Change/AI log: Added an editorial sprint-learning section to About (navigation anchor, responsive four-gate cards, passive vs purposeful product comparison, visual agent workflow and honest evidence boundary). Preserved previous public pitch and archive. The workshop's SDR/Apollo example is contextual instruction, not a Glossip integration. Source notes reference IMG_7651.HEIC, which was not supplied for this update; no slide content inferred. No production merge or manual deployment.
