@@ -200,3 +200,7 @@ Playfair Display and DM Sans approximate the supplied mood board (exact typeface
 ## 15. Warm inclusive refinement and routing
 
 `index.html` is the consumer app homepage; `app.html` mirrors it for legacy access. `about.html` is the consolidated group source of truth. Vercel clean URLs are enabled. Warm ivory, peach, rosewood and cocoa; approachable everyday portraits and no assumed skin type from images. Visual assets remain illustrative and require review for representation and rendering.
+
+## 16. Sprint work packages
+
+[Consolidated speaker prompt for Third](THIRD-PROMPT.md). WP01 shell and transition; WP02 optional profile; WP03 shelf search/add/remove; WP04 rule-based intent and illustrative looks; WP05 optional budget tester recommendations (comparison and live commerce pending); WP06 reference policy (production safety/privacy pending); WP07 integrations and partnership concepts only; WP08 local activity and feedback counts; WP09 About page and QA. Page transition 1.15s with kiss mark; opening 2.9s. No live AI or external orders. Full browser testing pending.
