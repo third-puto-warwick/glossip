@@ -458,3 +458,7 @@ About now matches six selectable guided journeys, single live phone, sample came
 ## 37. Expanded three-column demo studio
 
 Moved the top journey selector into a left photographic six-card navigation panel, with view mode and playback controls beside the device. Enlarged the physical phone to nearly the full available height (up to 960px); no controls beneath it. Right panel shows current stage and chronological illustrated overview, including revisits to Shop Smart. Manual mode retains centred phone and hides journey cards/overview. Responsive tablet and mobile layouts preserve controls and state; hidden native selector remains as compatibility hook for existing automation. All six original routes (44 steps) unchanged; controller syntax and integration anchors checked. Actual browser visual QA and production release pending.
+
+## 38. Compact split-pane studio
+
+Six photo journey choices are now a fixed 3-by-2 grid rather than a vertical list. Desktop keeps three columns; split-pane widths 650–1099px with at least 570px height keep the phone alongside the controls and bounded illustrated overview, using a compact fixed-height layout with no outer page scrolling. True small/mobile and very short windows retain scrolling to avoid clipping. No app logic or journey changes. CSS checked for layout constraints; browser verification still outstanding.

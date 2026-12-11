@@ -49,3 +49,92 @@
 @media(min-width:761px) and (max-width:1019px){.stage{height:auto;overflow:visible}.stage .phones,.stage[data-mode="manual"] .phones{grid-template-columns:minmax(170px,1fr) auto;justify-content:center;gap:14px}.studio-sidebar{grid-column:1;grid-row:1;justify-self:stretch}.stage .phone-panel,.stage[data-mode="manual"] #demo-panel{grid-column:2;grid-row:1/span 2;align-self:start}.stage .device{--device-h:min(900px,calc(100dvh - 42px),calc((100vw - 235px)*2.125))}.stage .journey{grid-column:1;grid-row:2;justify-self:stretch}.stage[data-mode="manual"] .phones{grid-template-columns:minmax(150px,1fr) auto minmax(150px,1fr)}.stage[data-mode="manual"] .device{--device-h:min(900px,calc(100dvh - 42px),calc((100vw - 350px)*2.125))}}
 @media(max-width:760px){.stage{height:auto;padding:7px 10px;overflow:visible}.stage .phones,.stage[data-mode="manual"] .phones{display:flex;flex-direction:column;align-items:center;gap:10px}.studio-sidebar{width:100%;max-width:none;gap:7px;order:0}.studio-brand{display:none}.studio-sidebar .switch{display:flex;gap:6px;justify-content:center;align-items:center}.studio-sidebar .switch button{flex:1}.studio-sidebar .switch a{flex:none}.journey-options .kicker{display:none}.journey-cards{display:flex;overflow-x:auto;gap:6px;scrollbar-width:thin;padding:1px 0 3px}.journey-card{flex:0 0 136px;grid-template-columns:42px 1fr;gap:5px;min-height:43px;padding:3px}.journey-card img{width:42px;height:37px}.journey-card strong{font-size:10px}.journey-card small{font-size:9px;margin-top:1px}.studio-playback{padding-top:4px}.studio-playback .controls button{min-height:30px}.studio-playback .status{height:14px;min-height:14px;max-height:14px;margin-top:4px;text-align:center}.stage .phone-panel,.stage[data-mode="manual"] #demo-panel{order:1;width:100%;align-items:center;justify-self:center}.stage .device{--device-h:min(900px,calc(100dvh - 202px),calc((100vw - 26px)*2.125));max-width:100%}.stage[data-mode="manual"] .device{--device-h:min(900px,calc(100dvh - 115px),calc((100vw - 26px)*2.125))}.stage .journey{order:2;max-width:430px;overflow:visible}.stage .journey ol{height:auto;max-height:none}.scene-media{height:180px}.stage .current-step{height:90px;min-height:90px;max-height:90px}}
 @media(max-height:569px) and (min-width:761px){.stage{height:auto;overflow:visible}.stage .device{--device-h:540px}}
+
+/* Two rows of photo choices, fixed-height studio including the split-pane layout. */
+.journey-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;overflow:visible;padding:0}
+.journey-card{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:4px;min-height:0;height:91px;padding:3px;text-align:left;overflow:hidden;border-radius:8px}
+.journey-card img{width:100%;height:43px;flex:none;object-fit:cover;border-radius:5px}
+.journey-card>span{display:block;min-width:0;padding:0 3px}
+.journey-card strong{font-size:10px;line-height:1.15;min-height:22px}
+.journey-card small{font-size:9px;line-height:1;margin-top:1px}
+.studio-sidebar{gap:8px}
+.studio-brand{font-size:23px;padding:0}.studio-brand img{width:24px;height:24px}
+.studio-sidebar .switch{grid-template-columns:1fr 1fr auto;align-items:center;gap:4px}
+.studio-sidebar .switch button{min-height:29px;padding:5px 4px;font-size:10px}
+.studio-sidebar .switch a{grid-column:auto;font-size:10px;text-align:center}
+.studio-playback{padding-top:6px}.studio-playback .controls button{min-height:30px}
+.studio-playback .status{height:24px;min-height:24px;max-height:24px;margin-top:3px}
+.journey-options .kicker{margin-bottom:4px}
+.stage .journey{display:flex;flex-direction:column;gap:0;min-height:0;overflow:hidden}
+.stage .journey h1{line-height:1.08;margin:2px 0 6px;min-height:0;flex:none;overflow-wrap:anywhere}
+.stage .scene-media{flex:none;min-height:0}
+.stage .current-step{height:94px;min-height:94px;max-height:94px;flex:none;overflow:auto;margin:5px 0}
+.stage .current-step strong{font-size:19px}.stage .current-step p{font-size:11px;line-height:1.25}
+.stage .overview-heading{flex:none;margin:4px 0}
+.stage .journey ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:49px;height:auto;max-height:none;min-height:0;align-content:start;gap:4px;flex:none;overflow:visible;padding:0}
+.stage .journey li{grid-template-columns:36px minmax(0,1fr) 15px;gap:4px;padding:3px;border-radius:7px;overflow:hidden}
+.stage .journey li img{width:36px;height:39px;border-radius:4px}
+.stage .journey li strong{font-size:10px;line-height:1.15}
+.stage .journey li small{display:none}
+.stage .journey li .number{width:15px;height:15px;font-size:9px}
+@media(min-width:1100px) and (min-height:570px){
+html,body{height:100%;overflow:hidden}
+.stage{height:100dvh;overflow:hidden;padding:7px clamp(12px,2vw,28px)}
+.stage .phones{flex:1;min-height:0;grid-template-columns:minmax(230px,1fr) auto minmax(230px,1fr);grid-template-rows:minmax(0,1fr);gap:clamp(12px,1.5vw,24px)}
+.stage .device{--device-h:min(960px,calc(100dvh - 42px),calc((100vw - 535px)*2.125))}
+.studio-sidebar,.stage .journey{max-height:100%;overflow:auto;scrollbar-width:thin}
+.stage .journey h1{font-size:clamp(23px,2.5vw,36px)}
+.stage .scene-media{height:clamp(90px,23dvh,220px)}
+.stage[data-mode="manual"] .phones{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.stage[data-mode="manual"] #demo-panel{grid-row:1;grid-column:2}
+}
+@media(min-width:650px) and (max-width:1099px) and (min-height:570px){
+html,body{height:100%;overflow:hidden}
+.stage{height:100dvh;overflow:hidden;padding:7px 12px;gap:4px}
+.stage .phones{display:grid;flex:1;grid-template-columns:minmax(245px,1fr) auto;grid-template-rows:auto minmax(0,1fr);gap:7px 13px;align-items:start;min-height:0}
+.studio-sidebar{grid-column:1;grid-row:1;justify-self:stretch;max-width:none;max-height:none;overflow:visible;gap:6px}
+.studio-brand{display:flex;font-size:22px}
+.studio-sidebar .switch{display:grid}
+.journey-options .kicker{display:block}
+.journey-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.journey-card{height:82px}
+.journey-card img{height:35px;width:100%}
+.journey-card strong{font-size:10px}
+.stage .phone-panel{grid-column:2;grid-row:1/span 2;justify-self:center;align-self:start;width:auto}
+.stage .device{--device-h:min(960px,calc(100dvh - 38px),calc((100vw - 294px)*2.125));max-width:none}
+.stage .journey{grid-column:1;grid-row:2;justify-self:stretch;align-self:stretch;max-width:none;max-height:100%;min-height:0;overflow:hidden;padding:0}
+.stage .journey .kicker{display:none}
+.stage .journey h1{font-size:19px;height:22px;min-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0 0 4px}
+.stage .scene-media{height:clamp(48px,11dvh,100px);max-height:none}
+.stage .current-step{height:70px;min-height:70px;max-height:70px;margin:4px 0}
+.stage .current-step strong{font-size:15px;margin:2px 0}
+.stage .current-step small{font-size:9px}
+.stage .current-step p{font-size:10px;margin:2px 0}
+.stage .journey ol{flex:1;min-height:0;grid-auto-rows:minmax(31px,1fr);grid-template-columns:repeat(3,minmax(0,1fr));overflow:auto;align-content:start}
+.stage .journey li{grid-template-columns:25px minmax(0,1fr);gap:3px;padding:3px;position:relative;min-height:31px}
+.stage .journey li img{width:25px;height:25px}
+.stage .journey li strong{font-size:9px}
+.stage .journey li .number{position:absolute;top:1px;left:1px;background:#fff9f2;color:#4b2223;width:12px;height:12px;font-size:7px}
+.stage[data-mode="manual"] .phones{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:8px}
+.stage[data-mode="manual"] .studio-sidebar{grid-column:1;grid-row:1}
+.stage[data-mode="manual"] #demo-panel{grid-column:2;grid-row:1;width:auto}
+.stage[data-mode="manual"] .device{--device-h:min(960px,calc(100dvh - 38px),calc((100vw - 265px)*2.125))}
+.stage[data-mode="manual"] .studio-sidebar .switch{display:flex;flex-direction:column;align-items:stretch}
+}
+@media(min-width:650px) and (max-width:1099px) and (min-height:570px) and (max-height:715px){
+.journey-card{height:68px;gap:2px}.journey-card img{height:26px}.journey-card strong{font-size:9px;min-height:20px}.journey-card small{font-size:8px}
+.studio-brand{display:none}.studio-sidebar{gap:4px}
+.stage .scene-media{height:48px}.stage .current-step{height:62px;min-height:62px;max-height:62px}
+.stage .overview-heading{margin:2px 0}.stage .journey ol{grid-auto-rows:31px}
+}
+@media(max-width:649px){
+html,body{height:auto;overflow:auto}
+.stage{height:auto;overflow:visible}
+.stage .phones,.stage[data-mode="manual"] .phones{display:flex;flex-direction:column;align-items:center;gap:9px}
+.studio-sidebar{width:100%;max-width:none}
+.journey-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.journey-card{height:70px;gap:2px}.journey-card img{height:33px}.journey-card strong{font-size:9px;min-height:20px}
+.stage .device{--device-h:min(900px,calc(100dvh - 235px),calc((100vw - 26px)*2.125));max-width:100%}
+.stage[data-mode="manual"] .device{--device-h:min(900px,calc(100dvh - 115px),calc((100vw - 26px)*2.125))}
+.stage .journey{overflow:visible;max-height:none}.stage .journey ol{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:49px;overflow:visible}
+}
