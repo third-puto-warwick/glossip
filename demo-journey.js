@@ -2,7 +2,7 @@
 function click(d,s){const b=d.querySelector(s);if(!b||b.disabled)throw Error("Control unavailable: "+s);b.click();}
 function act(d,a,id){click(d,'[data-action="'+a+'"]'+(id?'[data-id="'+id+'"]':''));}
 function page(d,p){click(d,'.nav [data-page="'+p+'"]');}
-function reveal(d,s){d.querySelector(s)?.scrollIntoView({block:"center",behavior:"auto"});}
+function reveal(d,s){d.defaultView?.GlossipReveal?.(s,"center");}
 const scenes=[{name:"Uncertainty",image:"uncertainty",alt:"Fictional beauty explorer at a crowded makeup desk"},{name:"Discover Me",image:"warm-drape",alt:"Fictional person exploring colour draping"},{name:"My Shelf",image:"capture",alt:"Illustrative lipstick capture"},{name:"Organise",image:"organised",alt:"Fictional makeup desk organised"},{name:"Gloss Me Up",image:"look",alt:"Fictional makeup look concept"},{name:"Shop Smart",image:"compare",alt:"Fictional beauty explorer considering a purchase"}];
 const steps=[
 {scene:0,title:"What suits me? What do I already own?",description:"Meet a beauty explorer overwhelmed by her collection. Start the same onboarding as the interactive app.",run:d=>{if(d.querySelector('[data-action="onboard-next"]')){act(d,"onboard-next");act(d,"goal","Find what suits me");}else page(d,"home");}},
