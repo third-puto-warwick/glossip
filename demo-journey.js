@@ -24,7 +24,7 @@ const ownedSteps=[
 {scene:2,title:"Identify my makeup",description:"The sample engine prepares suggested products.",actions:[a("v2-scan"),wait("#scan-candidates")]},
 {scene:3,title:"Confirm what I own",description:"Remove the wrong candidate, confirm the rest and see the organised shelf.",actions:[a("v2-toggle-candidate","berry"),a("v2-confirm-shelf"),a("onboard-next"),p("shelf"),wait("#organised-shelf")]},
 {scene:4,title:"Rediscover my makeup",description:"Select Use what I own from the visual menu. Glossip combines only owned products.",actions:[p("home"),a("owned-first"),a("agent-suggest","Help me use what I already own"),a("agent-run"),wait('[data-action="agent-save"]')]},
-{scene:4,title:"A different look, same shelf",description:"Switch to Soft Glam and see a different combination without shopping.",actions:[a("agent-suggest","Create a soft glam look using my shelf"),a("agent-run"),wait('[data-action="agent-save"]')]},
+{scene:4,title:"A different look, same shelf",description:"Try a different blush from the same shelf, without shopping.",actions:[a("agent-refine-preset","Try my other blush"),wait('[data-action="agent-save"]')]},
 {scene:4,title:"Only five minutes",description:"Refine for a faster routine and save it.",actions:[a("agent-refine-preset","I only have five minutes"),wait('[data-action="agent-save"]'),a("agent-save")]},
 {scene:5,title:"No extra purchase",description:"Compare a similar lipstick and choose to reuse instead.",actions:[p("discover"),a("v2-compare-id","brick2"),a("v2-compare"),wait("#compare-result"),a("v2-reuse"),a("agent-run"),wait('[data-action="agent-save"]')]}
 ];
