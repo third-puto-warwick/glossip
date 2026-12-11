@@ -17,5 +17,16 @@ const steps=[
 {scene:4,title:"Save my look",description:"Save the selected products for later.",actions:[a("agent-save")]},
 {scene:5,title:"Do I need this lipstick?",description:"Compare a new shade with the confirmed shelf and identify potential overlap.",actions:[p("discover"),a("v2-compare-id","brick2"),a("v2-compare"),wait("#compare-result")]},
 {scene:5,title:"Reuse before buying",description:"Return to an owned-product look. No purchase is a successful outcome.",actions:[a("v2-reuse"),a("agent-run"),wait('[data-action="agent-save"]')]}
-];root.GlossipJourney=steps;root.GlossipScenes=scenes;if(typeof module!=="undefined")module.exports={steps,scenes};
+];
+const ownedSteps=[
+{scene:0,title:"Use what I own",description:"Choose the photo-led goal: make more of my existing collection.",actions:[a("onboard-next"),a("goal","Use what I own")]},
+{scene:2,title:"Start with my shelf",description:"Continue past optional profile questions, then photograph the collection.",actions:[a("onboard-next"),a("onboard-next"),a("v2-upload-menu","shelf"),a("v2-open-sample-camera","shelf"),a("v2-capture-sample","shelf")]},
+{scene:2,title:"Identify my makeup",description:"The sample engine prepares suggested products.",actions:[a("v2-scan"),wait("#scan-candidates")]},
+{scene:3,title:"Confirm what I own",description:"Remove the wrong candidate, confirm the rest and see the organised shelf.",actions:[a("v2-toggle-candidate","berry"),a("v2-confirm-shelf"),a("onboard-next"),p("shelf"),wait("#organised-shelf")]},
+{scene:4,title:"Rediscover my makeup",description:"Select Use what I own from the visual menu. Glossip combines only owned products.",actions:[p("home"),a("owned-first"),a("agent-suggest","Help me use what I already own"),a("agent-run"),wait('[data-action="agent-save"]')]},
+{scene:4,title:"A different look, same shelf",description:"Switch to Soft Glam and see a different combination without shopping.",actions:[a("agent-suggest","Create a soft glam look using my shelf"),a("agent-run"),wait('[data-action="agent-save"]')]},
+{scene:4,title:"Only five minutes",description:"Refine for a faster routine and save it.",actions:[a("agent-refine-preset","I only have five minutes"),wait('[data-action="agent-save"]'),a("agent-save")]},
+{scene:5,title:"No extra purchase",description:"Compare a similar lipstick and choose to reuse instead.",actions:[p("discover"),a("v2-compare-id","brick2"),a("v2-compare"),wait("#compare-result"),a("v2-reuse"),a("agent-run"),wait('[data-action="agent-save"]')]}
+];
+root.GlossipJourneys={full:steps,owned:ownedSteps};root.GlossipJourney=steps;root.GlossipScenes=scenes;if(typeof module!=="undefined")module.exports={steps,ownedSteps,scenes};
 })(typeof globalThis!=="undefined"?globalThis:this);

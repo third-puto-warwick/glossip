@@ -12,3 +12,5 @@
 .stage[data-mode="manual"] .controls,.stage[data-mode="manual"] .status{margin-inline:auto}
 .stage[data-mode="manual"] #guide-panel{display:none!important}
 .stage[data-mode="manual"] .switch{align-self:center;width:100%;justify-content:center}
+
+/* Photo-first journey selector, fixed dimensions preserve demo position. */.journey-picker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:5px 0 9px}.journey-picker button{display:grid;grid-template-columns:48px minmax(0,1fr);gap:6px;align-items:center;min-height:48px;padding:3px;background:#fffaf4;border:1px solid #dcc8b5;border-radius:9px;color:#49352d;text-align:left;font-size:11px;font-weight:600}.journey-picker button[aria-pressed=true]{background:#4b2223;color:#fffaf4;border-color:#4b2223}.journey-picker img{width:48px;height:40px;object-fit:cover;border-radius:6px}.journey h1{font-size:clamp(23px,3vw,36px);margin-bottom:8px}.scene-media{height:clamp(100px,20dvh,205px)}@media(max-width:760px){.scene-media{height:160px}}
