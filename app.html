@@ -147,6 +147,12 @@ html,body{overscroll-behavior:none;overflow-anchor:none}.phone.embedded{overflow
 #view .choice.active,#view .drape-choice[aria-pressed=true],#view .skin-card[aria-pressed=true]{background:#EAD9BB;color:#382820;border-color:#86564E}
 #view .agent-execution{background:#4B2223;color:#FAF5ED}
 #view .recognition-candidate.active{background:#EAD9BB;border-color:#86564E;color:#382820}
+
+/* Embedded sessions must fill their actual frame, including mobile Safari. */
+html:has(.phone.embedded),body:has(.phone.embedded){display:block;margin:0;padding:0;height:100%;width:100%;overflow:hidden}
+.phone.embedded{height:100%;min-height:0;max-height:100%;width:100%;display:flex;flex-direction:column}
+.phone.embedded>header,.phone.embedded>.nav{flex-shrink:0}
+.phone.embedded #view{flex:1 1 0;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y}
 </style><link rel="icon" type="image/svg+xml" href="/favicon.svg"></head><body><div class="phone"><header><strong>Glossip.</strong><a href="/about" target="_top">About us ↗</a></header><main id="view"><p role="status">Loading Glossip…</p><noscript>Glossip needs JavaScript enabled to run.</noscript></main><nav class="nav" aria-label="App navigation"><button data-page="home"><b>⌂</b>Home</button><button data-page="shelf"><b>💄</b>My shelf</button><button data-page="looks"><b>✧</b>Looks</button><button data-page="discover"><b>📦</b>Shop Smart</button><button data-page="me"><b>♡</b>Me</button></nav><div class="opening" id="opening" role="region" aria-label="Welcome to Glossip"><div class="kiss" aria-hidden="true">💋</div><div class="wordmark">Glossip.</div><p>Wear your Gloss and Gossip!</p><button id="skip-opening" type="button">Skip intro</button></div></div><script src="safeguards.js"></script><script src="visual-agent.js"></script><script src="visual-agent-ui.js"></script><script src="beauty-intelligence.js"></script><script src="beauty-workshop-ui.js"></script><script src="shop-smart.js"></script><script src="shop-smart-ui.js"></script><script>
 const catalogue=[
 {demo:true,formulationComplete:true,ingredients:["synthetic-base-rose","synthetic-pigment-rose"],id:"rose",name:"Rose cream blush",type:"Blush",color:"#bc6879",eligible:true,suitability:8,price:6,testerAvailable:true,affiliate:false},
@@ -158,8 +164,9 @@ const catalogue=[
 {demo:true,formulationComplete:true,ingredients:["synthetic-base-taupe"],id:"taupe",name:"Velvet taupe shadow",type:"Eyes",color:"#8d786b",eligible:true,suitability:7,price:7,testerAvailable:true,affiliate:true}
 ];
 const demoPhone=new URLSearchParams(location.search).get("phone")==="demo";
+const manualPhone=new URLSearchParams(location.search).get("phone")==="manual";
 const storage=demoPhone?sessionStorage:localStorage;
-const storageKey=demoPhone?"glossip-autoplay-v4":"glossip-demo-v4";
+const storageKey=demoPhone?"glossip-autoplay-v4":manualPhone?"glossip-manual-v5":"glossip-demo-v4";
 const initial={testerReceipts:[],shelfConfirmed:false,sensitivity:"Not sure",shelf:["rose","brick","gold"],tone:"Not sure",style:"Everyday",saved:0,used:0,feedback:0,onboarded:false,goal:"Explore looks",skin:"Not sure",outfit:"Any"};
 let state={...initial,shelf:[...initial.shelf]},page="home",occasion="Everyday",outfit="Any",spend=false,budget=10,notice="";
 try{const stored=JSON.parse(storage.getItem(storageKey)||"null");if(stored&&Array.isArray(stored.shelf)){state={...initial,...stored,shelf:stored.shelf.filter(x=>catalogue.some(p=>p.id===x))}}}catch{}

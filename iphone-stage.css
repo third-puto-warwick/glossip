@@ -308,3 +308,16 @@ body{background:var(--mood-ivory);color:var(--mood-espresso)}
  .stage .journey li small{display:block}
 }
 @media(max-width:350px){.studio-sidebar .about-entry-copy>strong{font-size:10px}.studio-sidebar .about-entry>i{display:none}.studio-sidebar .switch button{font-size:10px}.mobile-journey-bar button{padding-inline:5px}}
+
+/* Two independent sessions, one visible physical device; hidden frames cannot intercept taps. */
+.stage .device-glass>.frame[hidden]{display:none!important;pointer-events:none!important}
+.stage .device-glass>.frame:not([hidden]){display:block;flex:1 1 0;min-height:0;min-width:0;width:100%;height:0;pointer-events:auto}
+.stage[data-mode="manual"] .journey-options,.stage[data-mode="manual"] #guide-panel{display:none!important}
+@media(max-width:649px),(hover:none) and (pointer:coarse) and (max-height:569px){
+ .stage .phones,.stage[data-mode="manual"] .phones{grid-template-rows:auto minmax(0,1fr);height:100%;min-height:0;flex:1 1 0}
+ .stage .phone-panel,.stage[data-mode="manual"] #demo-panel{position:relative;display:flex;height:100%;min-height:0;width:100%;align-items:stretch;overflow:hidden}
+ .stage .device,.stage[data-mode="manual"] .device{position:relative;width:100%;height:100%;min-height:0;flex:1 1 0}
+ .stage .device-glass{display:block;position:absolute;inset:0;height:100%;width:100%;min-height:0}
+ .stage .device-glass>.frame:not([hidden]){height:100%;width:100%;min-height:0;display:block;position:absolute;inset:0;pointer-events:auto}
+ .stage[data-mode="manual"] .studio-playback .status{display:block;height:13px;min-height:13px;max-height:13px}
+}
