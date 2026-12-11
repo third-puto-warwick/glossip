@@ -474,3 +474,7 @@ Bold action heading and concise invitation clarify that all six photo cards are 
 ## 41. Accent hierarchy and editorial About entry
 
 Kept warm cream and original photography, introduced vermilion for primary actions, plum for mode/selection and editorial surfaces, teal for completed/next actions, gold for selected-card and About cues. Repositioned About below the journey/playback area as a compact illustrated editorial link, with a smaller split-pane treatment. Updated app primary/secondary/upload states and About hero CTA consistently. No demo, purchase policy or app logic changes. App script syntax and markup anchors checked; actual viewport visual verification pending. Preview only.
+
+## 42. Restore supplied moodboard — production visual correction
+
+User rejected introduced vermilion/plum/teal/gold accent palette. Recovered original 9 December moodboard specification already documented in README (warm ivory #FAF5ED, taupe #A58C78, rosewood #86564E, espresso #382820, champagne #EAD9BB), plus established oxblood #4B2223 logo. Restored those accents across studio, embedded app and About. Use white-ivory cards, rosewood primary actions, oxblood selection/editorial feature, champagne secondary actions and completion cues; no introduced hues. Preserved photo cards, About placement and all interactions. Source moodboard image itself not recovered; palette taken from recorded specification. App script syntax checked; browser visual QA pending. User explicitly authorized production release.
