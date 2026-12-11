@@ -470,3 +470,7 @@ Fixed stretched fractional-height rows and hidden sublabels in the split-pane ov
 ## 40. Prominent journey and About entry points
 
 Bold action heading and concise invitation clarify that all six photo cards are selectable; corner arrows indicate exploration and a check indicates selection. Dedicated About Glossip button links to the existing separate pitch page, with stronger opening typography and unchanged claims/content. Maintains compact grid, palette and shared demo behavior. JS syntax and markup anchors checked; visual browser QA pending. Preview only.
+
+## 41. Accent hierarchy and editorial About entry
+
+Kept warm cream and original photography, introduced vermilion for primary actions, plum for mode/selection and editorial surfaces, teal for completed/next actions, gold for selected-card and About cues. Repositioned About below the journey/playback area as a compact illustrated editorial link, with a smaller split-pane treatment. Updated app primary/secondary/upload states and About hero CTA consistently. No demo, purchase policy or app logic changes. App script syntax and markup anchors checked; actual viewport visual verification pending. Preview only.
