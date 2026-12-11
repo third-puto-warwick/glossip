@@ -466,3 +466,7 @@ Six photo journey choices are now a fixed 3-by-2 grid rather than a vertical lis
 ## 39. Detail-rich illustrated overview
 
 Fixed stretched fractional-height rows and hidden sublabels in the split-pane overview. Group consecutive steps into illustrated chapters with concise action labels derived from all 44 actual route steps, completion counts, subtle active outlines and larger photo thumbnails. Split-pane current scene and explanation share a compact horizontal row; overview uses two content-sized columns. Wide desktop uses a compact vertical timeline. Retains all six existing route choices and demo state. Verified JavaScript syntax and complete route label coverage; browser visual QA not performed. Preview only.
+
+## 40. Prominent journey and About entry points
+
+Bold action heading and concise invitation clarify that all six photo cards are selectable; corner arrows indicate exploration and a check indicates selection. Dedicated About Glossip button links to the existing separate pitch page, with stronger opening typography and unchanged claims/content. Maintains compact grid, palette and shared demo behavior. JS syntax and markup anchors checked; visual browser QA pending. Preview only.
